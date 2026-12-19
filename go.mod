@@ -1,3 +1,2 @@
-module github.com/tileshovalim/assignment1
-
-go 1.27.5
+﻿module github.com/tileshovalim/assignment1
+go 1.23
